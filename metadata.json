@@ -1,0 +1,6 @@
+{
+  "name": "LumaLoop",
+  "description": "A calming, offline-first geometric tile-rotation puzzle game with glowing circuits, collectible silhouettes, and pentatonic chimes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
